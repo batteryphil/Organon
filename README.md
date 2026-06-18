@@ -63,3 +63,5 @@ For a detailed description start the manual after installation.
 
 
 
+
+[![IssueHunt Badge](https://issuehunt.io/repos/XRoemer/Organon.svg)](https://issuehunt.io/r/XRoemer/Organon)
